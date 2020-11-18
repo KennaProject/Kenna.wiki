@@ -13,7 +13,7 @@ The goal of the algorithm is to prefect a ‘policy’ which defines how the act
 
 The hyperparameters for any ML-agents object needs to be contained in a YAML object file (separate). The actual YAML object contains the collection of Hyperparameters applicable to a specific scenario. 
 
-![image.png](/.attachments/image-c876c0e7-c1a5-4a8f-890b-b1e9c319771f.png)
+![](https://github.com/KennaProject/Kenna/blob/main/Content/image-c876c0e7-c1a5-4a8f-890b-b1e9c319771f.png)
 
 # Behaviour Parameters
 It is important to understand the behaviour parameters module within the ML-agents package. This module briefly is responsible for configuring set operation specifications for the ML-agents engine to enforce during training. 
@@ -21,7 +21,7 @@ It is important to understand the behaviour parameters module within the ML-agen
 This is where the agent’s hyperparameter object needs to be selected, The Vector space the scenario will operate in and a bunch of other configurations. 
 The default agent of the Kenna system automatically configures the Behaviour parameters module, but for more specific changes configuration with custom agents or direct changes on the component inspector is required. 
 
-![image.png](/.attachments/image-c3c4015e-8211-414c-ba94-e688f1c0872c.png)
+![](https://github.com/KennaProject/Kenna/blob/main/Content/image-c3c4015e-8211-414c-ba94-e688f1c0872c.png)
 
 
 # Discrete action spaces (vector actions) 
@@ -46,9 +46,9 @@ To create a custom Agent script, it is important to use the Kenna.AI endpoint in
 
 Access the Kenna.AI endpoint by referencing the train brain component.
 
-![image.png](/.attachments/image-a1faaa8b-d14f-4b7f-9978-457a53f6d608.png)
+![](https://github.com/KennaProject/Kenna/blob/main/Content/image-a1faaa8b-d14f-4b7f-9978-457a53f6d608.png)
 
 An Example would be setting the active task as follows:
 
-![image.png](/.attachments/image-3ef8bb01-242c-4937-937e-b6fa015f2490.png)
+![](https://github.com/KennaProject/Kenna/blob/main/Content/image-3ef8bb01-242c-4937-937e-b6fa015f2490.png)
 
