@@ -2,7 +2,7 @@
 The purpose of the scenario editor window is to assist users in creating their scenario from scratch. The scenario can be seen as wizard, guiding the user from the setting of the scene to the YAML configuration. The window is created through the EditorWindow class, using the UnityEditor library.
 ## General Feel of Editor ##
 
-![image.png](/.attachments/image-61e4b703-00a6-4810-95c0-c0a618bac371.png)
+![](https://github.com/KennaProject/Kenna/blob/main/Content/image-61e4b703-00a6-4810-95c0-c0a618bac371.png)
 The window is found in the Kenna section in the burger menu. The window is well descriptive in that the user will know exactly what to do in each page of the editor.
 The user will need to progress from the Area of Interest page until they have completed the Conversion section.
 
