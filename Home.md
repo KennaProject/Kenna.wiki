@@ -1,1 +1,1 @@
-Welcome to the KennaWiki wiki!
+Welcome to the Kenna wiki!
